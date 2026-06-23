@@ -250,6 +250,10 @@ border-box;
 }
 
 @media (max-width: 768px) {
+
+   .navbar {
+        position: static;
+    }
     .navbar .container {
         flex-direction: column;
     }
